@@ -1,0 +1,777 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>زياد منصور | صفحة هوية رقمية — مصوّر ومخرج محتوى</title>
+<meta name="description" content="زياد منصور — مصوّر ومخرج محتوى في المنصورة. صفحة واحدة فيها شغلي وكل لينكات التواصل، وكارت QR يفتحها في ثانية.">
+<meta name="theme-color" content="#0C0B0A">
+<link rel="canonical" href="https://alaayasser741.github.io/darb-identity/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="زياد منصور">
+<meta property="og:title" content="زياد منصور | صفحة هوية رقمية">
+<meta property="og:description" content="شغلي وكل لينكات التواصل في صفحة واحدة. امسح الكود أو قرّب الموبايل من الكارت.">
+<meta property="og:image" content="https://alaayasser741.github.io/darb-identity/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230C0B0A'/%3E%3Ctext x='32' y='45' font-family='serif' font-size='34' fill='%23D8914C' text-anchor='middle'%3E%D8%B2%3C/text%3E%3C/svg%3E">
+<script>document.documentElement.className+=" js";</script>
+<link rel="preload" href="assets/fonts/amiri-700-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/plex-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Amiri";src:url("assets/fonts/amiri-700-arabic.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Plex Arabic";src:url("assets/fonts/plex-400-arabic.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Plex Arabic";src:url("assets/fonts/plex-600-arabic.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
+
+:root{
+  --ink:#0C0B0A; --ink-2:#131110; --ink-3:#1B1815;
+  --ivory:#F3ECE1; --dim:#B9AC9C; --dim-2:#8A7F72;
+  --amber:#D8914C; --amber-2:#EFC08A;
+  --line:rgba(243,236,225,.13); --line-2:rgba(243,236,225,.07);
+  --ff-display:"Amiri",Georgia,"Times New Roman",serif;
+  --ff-body:"Plex Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;
+  --wrap:1160px; --r:22px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--ivory);font-family:var(--ff-body);font-size:16.5px;line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.is-locked{overflow:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{margin:0;font-weight:700;line-height:1.15}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:6px}
+::selection{background:var(--amber);color:#1a1208}
+.wrap{width:min(var(--wrap),calc(100% - 44px));margin-inline:auto}
+.skip{position:absolute;inset-inline-start:-999px;top:8px;background:var(--amber);color:#1a1208;padding:10px 18px;border-radius:10px;z-index:200}
+.skip:focus{inset-inline-start:12px}
+
+.grain{position:fixed;inset:0;z-index:2;pointer-events:none;opacity:.055;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E")}
+.spot{position:fixed;z-index:1;inset:0;pointer-events:none;opacity:0;transition:opacity .5s ease;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(216,145,76,.10),transparent 62%)}
+body.has-pointer .spot{opacity:1}
+.progress{position:fixed;inset-inline:0;top:0;height:2px;z-index:60;background:var(--amber);transform:scaleX(0);transform-origin:right;will-change:transform}
+
+.loader{position:fixed;inset:0;z-index:120;display:grid;place-items:center;background:var(--ink);transition:opacity .7s ease,visibility .7s ease}
+.loader.is-hidden{opacity:0;visibility:hidden}
+.loader-in{display:grid;justify-items:center;gap:20px;text-align:center}
+.loader-mark{font-family:var(--ff-display);font-size:clamp(30px,7vw,46px);color:var(--ivory);opacity:0;animation:markIn 1s .15s ease forwards}
+.loader-mark span{color:var(--amber)}
+.loader-bar{width:150px;height:2px;background:var(--line);overflow:hidden}
+.loader-bar i{display:block;height:100%;width:38%;background:var(--amber);animation:sweep 1.15s ease-in-out infinite}
+.loader-t{font-size:11.5px;letter-spacing:.32em;color:var(--dim-2);text-transform:uppercase}
+@keyframes markIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes sweep{0%{transform:translateX(120%)}100%{transform:translateX(-260%)}}
+
+.demo-bar{position:relative;z-index:5;background:var(--ink-3);border-bottom:1px solid var(--line-2);color:var(--dim);font-size:12.5px;text-align:center;padding:9px 16px}
+.demo-bar b{color:var(--amber-2);font-weight:600}
+
+.hdr{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(12,11,10,.72);border-bottom:1px solid var(--line-2)}
+.hdr-in{display:flex;align-items:center;justify-content:space-between;gap:18px;height:70px}
+.brand{display:flex;align-items:center;gap:11px}
+.brand-mark{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-family:var(--ff-display);font-size:22px;color:var(--amber);border:1px solid var(--line);background:var(--ink-2)}
+.brand-t{font-family:var(--ff-display);font-size:19px;line-height:1.1}
+.brand-s{display:block;font-size:10.5px;letter-spacing:.22em;color:var(--dim-2)}
+.nav{display:flex;align-items:center;gap:26px;font-size:14px;color:var(--dim)}
+.nav a{position:relative;padding-block:6px;transition:color .25s}
+.nav a::after{content:"";position:absolute;inset-inline:0;bottom:0;height:1px;background:var(--amber);transform:scaleX(0);transform-origin:right;transition:transform .3s ease}
+.nav a:hover{color:var(--ivory)}
+.nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:12px 22px;border-radius:999px;font-size:14.5px;font-weight:600;border:1px solid transparent;transition:transform .25s ease,background .25s ease,color .25s ease,border-color .25s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn--amber{background:var(--amber);color:#1a1208}
+.btn--amber:hover{background:var(--amber-2)}
+.btn--ghost{border-color:var(--line);color:var(--ivory)}
+.btn--ghost:hover{border-color:var(--amber);color:var(--amber-2)}
+.btn svg{width:17px;height:17px}
+.hdr .btn{padding:10px 18px;font-size:13.5px}
+
+.hero{position:relative;padding:clamp(38px,6vw,74px) 0 0;overflow:hidden}
+.hero::before{content:"";position:absolute;inset-inline-start:-14%;top:-24%;width:56vw;height:56vw;border-radius:50%;background:radial-gradient(circle,rgba(216,145,76,.14),transparent 66%);filter:blur(18px);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(26px,4vw,58px);align-items:center;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.18em;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:7px 15px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 4px rgba(216,145,76,.18)}
+.hero h1{font-family:var(--ff-display);font-size:clamp(52px,9vw,104px);line-height:.98;margin:20px 0 6px;letter-spacing:-.01em}
+.hero h1 .ln{display:block;overflow:hidden}
+html.js .hero h1 .ln span{transform:translateY(105%);transition:transform 1.05s cubic-bezier(.2,.75,.2,1)}
+html.js .hero h1 .ln:nth-child(2) span{transition-delay:.13s}
+html.js body.ready .hero h1 .ln span{transform:none}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero-role{display:flex;flex-wrap:wrap;align-items:center;gap:12px;color:var(--dim);font-size:14.5px;margin-bottom:18px}
+.hero-role s{width:26px;height:1px;background:var(--amber);display:inline-block}
+.hero-lede{font-size:clamp(16px,1.5vw,18.5px);color:var(--dim);max-width:44ch;line-height:1.9}
+.hero-lede b{color:var(--ivory);font-weight:600}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero-stats{display:flex;gap:clamp(20px,3vw,40px);margin-top:34px;padding-top:24px;border-top:1px solid var(--line-2)}
+.hero-stats b{display:block;font-family:var(--ff-display);font-size:clamp(24px,3vw,32px);color:var(--ivory);line-height:1}
+.hero-stats span{font-size:12.5px;color:var(--dim-2)}
+.hero-art{position:relative}
+.portrait{position:relative;border-radius:200px 200px 26px 26px;overflow:hidden;border:1px solid var(--line);background:var(--ink-2);aspect-ratio:4/5}
+.portrait img{width:100%;height:100%;object-fit:cover;filter:saturate(.92) contrast(1.03);transform:scale(1.02);transition:transform .8s cubic-bezier(.2,.75,.2,1)}
+.portrait::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(12,11,10,.55),transparent 46%)}
+.portrait:hover img{transform:scale(1.06)}
+.portrait-tag{position:absolute;z-index:2;inset-inline-start:16px;bottom:16px;font-size:12px;color:var(--ivory);background:rgba(12,11,10,.62);border:1px solid var(--line);border-radius:999px;padding:6px 14px;backdrop-filter:blur(6px)}
+.hero-badge{position:absolute;z-index:3;inset-inline-end:-10px;top:26px;background:var(--ivory);color:#161310;border-radius:16px;padding:12px 16px;font-size:12.5px;line-height:1.4;font-weight:600;box-shadow:0 20px 40px -22px rgba(0,0,0,.9);transform:rotate(-4deg)}
+.hero-badge b{display:block;font-family:var(--ff-display);font-size:17px}
+
+/* marquee */
+.mq{margin-top:clamp(34px,5vw,58px);border-block:1px solid var(--line-2);overflow:hidden;padding:15px 0;background:var(--ink-2)}
+.mq-track{display:flex;gap:0;width:max-content;animation:mq 34s linear infinite}
+.mq:hover .mq-track{animation-play-state:paused}
+.mq-track span{display:inline-flex;align-items:center;gap:22px;padding-inline:22px;font-family:var(--ff-display);font-size:clamp(18px,2.2vw,26px);color:var(--dim);white-space:nowrap}
+.mq-track span::after{content:"✦";font-family:var(--ff-body);font-size:12px;color:var(--amber)}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(50%)}}
+
+/* section shell */
+.sec{position:relative;padding:clamp(60px,8vw,110px) 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:clamp(28px,4vw,46px)}
+.sec-num{font-size:12px;letter-spacing:.3em;color:var(--amber);display:block;margin-bottom:12px}
+.sec-h{font-family:var(--ff-display);font-size:clamp(32px,5vw,54px);line-height:1.06}
+.sec-sub{color:var(--dim);max-width:52ch;font-size:15.5px;line-height:1.85;margin-top:14px}
+.sec-meta{font-size:12.5px;color:var(--dim-2);border:1px solid var(--line);border-radius:999px;padding:8px 16px;white-space:nowrap}
+
+/* links */
+.links{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.link{position:relative;display:flex;align-items:center;gap:16px;padding:19px 20px;border:1px solid var(--line);border-radius:18px;background:var(--ink-2);overflow:hidden;transition:border-color .3s ease,transform .3s ease;will-change:transform}
+.link::before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(216,145,76,.16),rgba(216,145,76,.03));opacity:0;transition:opacity .35s ease}
+.link:hover{border-color:rgba(216,145,76,.5)}
+.link:hover::before{opacity:1}
+.link-ico{position:relative;width:46px;height:46px;flex:0 0 46px;border-radius:14px;display:grid;place-items:center;background:var(--ink-3);border:1px solid var(--line);color:var(--amber);transition:transform .35s ease,color .3s ease}
+.link:hover .link-ico{transform:rotate(-6deg) scale(1.06);color:var(--amber-2)}
+.link-ico svg{width:22px;height:22px}
+.link-b{position:relative;flex:1;min-width:0}
+.link-t{font-weight:600;font-size:16px;display:flex;align-items:center;gap:8px}
+.link-t em{font-style:normal;font-size:12px;color:var(--dim-2);font-weight:400;direction:ltr;unicode-bidi:embed}
+.link-d{font-size:13px;color:var(--dim-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.link-go{position:relative;width:34px;height:34px;flex:0 0 34px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);color:var(--dim);transition:background .3s ease,color .3s ease,transform .3s ease}
+.link:hover .link-go{background:var(--amber);color:#1a1208;border-color:var(--amber);transform:translateX(-4px)}
+.link-go svg{width:15px;height:15px}
+.links-note{margin-top:22px;font-size:13px;color:var(--dim-2);display:flex;align-items:center;gap:10px}
+.links-note i{width:6px;height:6px;border-radius:50%;background:var(--amber);display:inline-block;flex:0 0 6px}
+
+/* work */
+.work{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.wk{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--ink-2);cursor:zoom-in}
+.wk img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;transition:transform .9s cubic-bezier(.2,.75,.2,1),filter .5s ease;filter:saturate(.95)}
+.wk:hover img{transform:scale(1.05)}
+.wk::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(8,7,6,.9) 4%,rgba(8,7,6,.15) 48%,transparent 72%);opacity:.86;transition:opacity .4s ease}
+.wk:hover::after{opacity:1}
+.wk-cap{position:absolute;z-index:2;inset-inline:18px;bottom:16px;display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+.wk-t{font-family:var(--ff-display);font-size:clamp(20px,2.4vw,26px);line-height:1.2}
+.wk-k{font-size:12px;color:var(--amber-2);letter-spacing:.12em;margin-bottom:5px;display:block}
+.wk-n{font-size:11.5px;color:var(--dim-2);border:1px solid var(--line);border-radius:999px;padding:4px 11px;backdrop-filter:blur(4px)}
+.wk-zoom{position:absolute;z-index:2;inset-inline-end:16px;top:16px;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:rgba(12,11,10,.6);border:1px solid var(--line);color:var(--ivory);opacity:0;transform:scale(.8);transition:opacity .3s ease,transform .3s ease;backdrop-filter:blur(6px)}
+.wk:hover .wk-zoom{opacity:1;transform:none}
+.wk-zoom svg{width:16px;height:16px}
+
+/* about */
+.about{display:grid;grid-template-columns:1fr .85fr;gap:clamp(28px,5vw,64px);align-items:start}
+.about-p{color:var(--dim);font-size:16px;line-height:2;margin-bottom:18px}
+.about-p b{color:var(--ivory);font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:26px}
+.tag{font-size:13px;color:var(--ivory);border:1px solid var(--line);border-radius:999px;padding:8px 16px;background:var(--ink-2);transition:border-color .3s,color .3s}
+.tag:hover{border-color:var(--amber);color:var(--amber-2)}
+.facts{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--ink-2)}
+.fact{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:17px 20px;border-bottom:1px solid var(--line-2);font-size:14px}
+.fact:last-child{border-bottom:0}
+.fact span{color:var(--dim-2)}
+.fact b{font-weight:600;color:var(--ivory);text-align:end}
+.fact b i{font-style:normal;color:var(--amber)}
+
+/* card + qr */
+.cardsec{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(28px,5vw,64px);align-items:center}
+.nfc{perspective:1200px}
+.nfc-card{position:relative;aspect-ratio:1.62/1;border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;justify-content:space-between;color:#171310;background:linear-gradient(135deg,#F7F0E5,#E7D9C4 56%,#F2E7D6);border:1px solid rgba(255,255,255,.5);box-shadow:0 34px 70px -34px rgba(0,0,0,.95),inset 0 1px 0 rgba(255,255,255,.75);transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) rotate(-3deg);transform-style:preserve-3d;transition:transform .25s ease;overflow:hidden}
+.nfc-card::before{content:"";position:absolute;inset-inline-start:-30%;top:-60%;width:42%;height:200%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.42),transparent);transform:rotate(18deg);animation:sheen 7s ease-in-out infinite}
+@keyframes sheen{0%,62%{transform:translateX(-40%) rotate(18deg)}100%{transform:translateX(300%) rotate(18deg)}}
+.nfc-top{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;position:relative;z-index:2}
+.nfc-n{font-family:var(--ff-display);font-size:clamp(22px,3vw,28px);line-height:1.1}
+.nfc-r{font-size:11.5px;letter-spacing:.16em;color:#6B5842;margin-top:4px}
+.nfc-qr{width:74px;height:74px;border-radius:10px;background:#fff;padding:5px;flex:0 0 74px}
+.nfc-qr img{width:100%;height:100%;object-fit:contain}
+.nfc-bot{position:relative;z-index:2;display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+.nfc-l{font-size:11.5px;color:#6B5842;direction:ltr;text-align:left}
+.nfc-wave{display:flex;align-items:center;gap:5px;color:#8A6A3F}
+.nfc-wave svg{width:20px;height:20px}
+.nfc-cap{margin-top:18px;font-size:12.5px;color:var(--dim-2);text-align:center}
+.qr-steps{display:grid;gap:14px;margin-top:24px}
+.qr-step{display:flex;gap:14px;align-items:flex-start}
+.qr-step b{font-family:var(--ff-display);font-size:20px;color:var(--amber);line-height:1;flex:0 0 30px}
+.qr-step p{font-size:14.5px;color:var(--dim);line-height:1.7}
+.qr-step p strong{color:var(--ivory);font-weight:600}
+
+/* contact */
+.contact{position:relative;text-align:center;padding:clamp(56px,8vw,100px) 0}
+.contact::before{content:"";position:absolute;inset-inline:0;top:0;height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent)}
+.contact h2{font-family:var(--ff-display);font-size:clamp(34px,6vw,64px);line-height:1.05;margin-bottom:16px}
+.contact h2 em{font-style:normal;color:var(--amber)}
+.contact p{color:var(--dim);max-width:46ch;margin:0 auto 30px}
+.contact-cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.share{margin-top:26px;display:inline-flex;align-items:center;gap:9px;font-size:13.5px;color:var(--dim);border:1px dashed var(--line);border-radius:999px;padding:10px 18px;transition:color .3s,border-color .3s}
+.share:hover{color:var(--amber-2);border-color:rgba(216,145,76,.5)}
+.share svg{width:16px;height:16px}
+
+/* footer */
+.ftr{border-top:1px solid var(--line-2);padding:30px 0 40px;background:var(--ink-2)}
+.ftr-in{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--dim-2)}
+.ftr-in a{color:var(--dim)}
+.ftr-in a:hover{color:var(--amber-2)}
+.ftr-soc{display:flex;gap:10px}
+.ftr-soc a{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);color:var(--dim);transition:color .3s,border-color .3s,transform .3s}
+.ftr-soc a:hover{color:var(--amber);border-color:var(--amber);transform:translateY(-2px)}
+.ftr-soc svg{width:16px;height:16px}
+
+/* dialog */
+.lb{border:0;padding:0;background:transparent;max-width:min(92vw,760px);width:100%;color:var(--ivory)}
+.lb::backdrop{background:rgba(6,5,4,.88);backdrop-filter:blur(6px)}
+.lb img{width:100%;border-radius:18px;border:1px solid var(--line)}
+.lb-x{position:absolute;top:-14px;inset-inline-end:-6px;width:40px;height:40px;border-radius:50%;background:var(--ivory);color:#161310;display:grid;place-items:center;font-size:20px;line-height:1}
+.lb-cap{display:flex;justify-content:space-between;gap:12px;margin-top:12px;font-size:13.5px;color:var(--dim)}
+
+/* toast */
+.toast{position:fixed;inset-inline:0;bottom:26px;z-index:150;display:flex;justify-content:center;pointer-events:none}
+.toast span{background:var(--ivory);color:#161310;font-size:13.5px;font-weight:600;padding:11px 22px;border-radius:999px;opacity:0;transform:translateY(14px);transition:opacity .3s ease,transform .3s ease}
+.toast.is-on span{opacity:1;transform:none}
+
+/* reveal */
+html.js .rv{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.75,.2,1),transform .8s cubic-bezier(.2,.75,.2,1);transition-delay:calc(var(--i,0) * 80ms)}
+html.js .rv.in{opacity:1;transform:none}
+
+/* responsive */
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-art{order:-1;max-width:420px}
+  .hero-badge{inset-inline-end:auto;inset-inline-start:-6px}
+  .about,.cardsec{grid-template-columns:1fr}
+  .nfc{max-width:440px;margin-inline:auto}
+  .links{grid-template-columns:1fr}
+  .nav{display:none}
+}
+@media (max-width:640px){
+  .wrap{width:calc(100% - 32px)}
+  .hero-stats{gap:18px;justify-content:space-between}
+  .hero-stats b{font-size:22px}
+  .work{grid-template-columns:1fr}
+  .wk img{aspect-ratio:4/3}
+  .sec-head{flex-direction:column;align-items:flex-start}
+  .hdr .btn span{display:none}
+  .hdr .btn{padding:10px 13px}
+  .link{padding:16px;gap:12px}
+  .link-ico{width:42px;height:42px;flex-basis:42px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
+  html.js .rv,.rv{opacity:1;transform:none;transition:none}
+  html.js .hero h1 .ln span,.hero h1 .ln span{transform:none;transition:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#links">روح للينكات</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="spot" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<div class="loader" id="loader">
+  <div class="loader-in">
+    <div class="loader-mark">زياد <span>منصور</span></div>
+    <div class="loader-bar"><i></i></div>
+    <div class="loader-t">identity card</div>
+  </div>
+</div>
+
+<div class="demo-bar">نسخة تجريبية للمحافظة على خصوصية مشاريع عملائنا — الاسم والبيانات وروابط التواصل وهمية، وأي رسالة من الصفحة بتروح لـ<b>درب</b></div>
+
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="#top" aria-label="زياد منصور — أول الصفحة">
+      <span class="brand-mark" aria-hidden="true">ز</span>
+      <span>
+        <span class="brand-t">زياد منصور</span>
+        <span class="brand-s">ZIAD MANSOUR</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="أقسام الصفحة">
+      <a href="#links">لينكاتي</a>
+      <a href="#work">شغلي</a>
+      <a href="#about">عني</a>
+      <a href="#card">الكارت</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+    <a class="btn btn--amber" href="https://wa.me/201040353590?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%B5%D9%81%D8%AD%D8%A9%20%D8%B2%D9%8A%D8%A7%D8%AF%20%D9%85%D9%86%D8%B5%D9%88%D8%B1%20%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D9%8A%D8%A8%D9%8A%D8%A9%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%B5%D9%81%D8%AD%D8%A9%20%D8%B2%D9%8A%D9%87%D8%A7" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.2 8.2 0 1 1 8 19.2z"/><path d="M8.6 9.1c.2 2.4 2 4.3 4.4 4.7"/></svg>
+      <span>كلّمني</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow"><i aria-hidden="true"></i>متاح لجلسات يناير وفبراير</span>
+        <h1>
+          <span class="ln"><span>زياد</span></span>
+          <span class="ln"><span><em>منصور</em></span></span>
+        </h1>
+        <p class="hero-role"><span>مصوّر ومخرج محتوى</span><s aria-hidden="true"></s><span>المنصورة</span></p>
+        <p class="hero-lede">بحوّل اللحظة لصورة تفضل في الدماغ. بشتغل مع <b>براندات ومطاعم وناس</b> في الدقهلية والقاهرة: أفراح، بورتريه، ومحتوى سوشيال بيوقف السكرول.</p>
+        <div class="hero-cta">
+          <a class="btn btn--amber" href="#work">شوف شغلي
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H6"/><path d="M11 6l-6 6 6 6"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="#links">كل لينكاتي</a>
+        </div>
+        <div class="hero-stats">
+          <div><b data-count="7">٠</b><span>سنين في التصوير</span></div>
+          <div><b data-count="140" data-suffix="+">٠</b><span>جلسة تصوير</span></div>
+          <div><b data-count="32">٠</b><span>براند اشتغلت معاه</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="portrait" data-tilt>
+          <img src="assets/img/portrait.webp" width="900" height="1125" alt="زياد منصور ماسك كاميرا في الاستوديو" fetchpriority="high" decoding="async">
+          <span class="portrait-tag">ستوديو المنصورة · ٢٠٢٦</span>
+        </div>
+        <div class="hero-badge"><b>١٤٠+</b>جلسة خلصت</div>
+      </div>
+    </div>
+    <div class="mq" aria-hidden="true">
+      <div class="mq-track">
+        <span>تصوير أفراح</span><span>بورتريه</span><span>تصوير أكل ومنتجات</span><span>محتوى سوشيال</span><span>إخراج ومونتاج</span><span>تصوير إعلانات</span>
+        <span>تصوير أفراح</span><span>بورتريه</span><span>تصوير أكل ومنتجات</span><span>محتوى سوشيال</span><span>إخراج ومونتاج</span><span>تصوير إعلانات</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="links">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-num">٠١ — اللينكات</span>
+          <h2 class="sec-h">كل حاجة في صفحة واحدة</h2>
+          <p class="sec-sub">بدل ما تبعت ٦ لينكات وتنسى واحد: ابعت اللينك ده. اللي قدامك يلاقي شغلك، رقمك، وطريقة الحجز من غير ما يسأل.</p>
+        </div>
+        <span class="sec-meta">٦ لينكات · محدّثة</span>
+      </div>
+      <ul class="links">
+        <li class="rv" style="--i:0">
+          <a class="link" data-magnet href="https://wa.me/201040353590?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1%20%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF" target="_blank" rel="noopener">
+            <span class="link-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5l1.3-4.2A8.2 8.2 0 1 1 8 19.2z"/><path d="M8.6 9.1c.2 2.4 2 4.3 4.4 4.7"/></svg></span>
+            <span class="link-b">
+              <span class="link-t">واتساب <em>احجز جلسة</em></span>
+              <span class="link-d">رد في نفس اليوم · أسعار واضحة من أول رسالة</span>
+            </span>
+            <span class="link-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H6"/><path d="M11 6l-6 6 6 6"/></svg></span>
+          </a>
+        </li>
+        <li class="rv" style="--i:1">
+          <a class="link" data-magnet href="https://www.instagram.com/" target="_blank" rel="noopener">
+            <span class="link-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></span>
+            <span class="link-b">
+              <span class="link-t">انستجرام <em>@ziad.mansour.photo</em></span>
+              <span class="link-d">أحدث الصور كل يوم، وكواليس الشغل</span>
+            </span>
+            <span class="link-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H6"/><path d="M11 6l-6 6 6 6"/></svg></span>
+          </a>
+        </li>
+        <li class="rv" style="--i:2">
+          <a class="link" data-magnet href="https://www.behance.net/" target="_blank" rel="noopener">
+            <span class="link-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 7h5.2a2.6 2.6 0 0 1 0 5.2H4z"/><path d="M4 12.2h5.8a2.9 2.9 0 0 1 0 5.8H4z"/><path d="M15.5 14.6h5a2.5 2.5 0 0 0-5 0v1a2.5 2.5 0 0 0 4.6 1.2"/><path d="M16.2 7.4h3.4"/></svg></span>
+            <span class="link-b">
+              <span class="link-t">بيهانس <em>behance.net</em></span>
+              <span class="link-d">المشاريع الكاملة بالتفاصيل والكريديت</span>
+            </span>
+            <span class="link-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H6"/><path d="M11 6l-6 6 6 6"/></svg></span>
+          </a>
+        </li>
+        <li class="rv" style="--i:3">
+          <a class="link" data-magnet href="https://www.tiktok.com/" target="_blank" rel="noopener">
+            <span class="link-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4v9.6a3.4 3.4 0 1 1-3-3.4"/><path d="M14 4c.4 2.6 2 4.2 4.6 4.4"/></svg></span>
+            <span class="link-b">
+              <span class="link-t">تيك توك <em>@ziadmansour</em></span>
+              <span class="link-d">كواليس التصوير وإضاءة في ٣٠ ثانية</span>
+            </span>
+            <span class="link-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H6"/><path d="M11 6l-6 6 6 6"/></svg></span>
+          </a>
+        </li>
+        <li class="rv" style="--i:4">
+          <a class="link" data-magnet href="https://www.youtube.com/" target="_blank" rel="noopener">
+            <span class="link-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.8" y="5.6" width="18.4" height="12.8" rx="4"/><path d="M10.4 9.4l5 2.6-5 2.6z"/></svg></span>
+            <span class="link-b">
+              <span class="link-t">يوتيوب <em>ziad mansour</em></span>
+              <span class="link-d">دروس تصوير وتجارب كاملة على الأرض</span>
+            </span>
+            <span class="link-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H6"/><path d="M11 6l-6 6 6 6"/></svg></span>
+          </a>
+        </li>
+        <li class="rv" style="--i:5">
+          <a class="link" data-magnet href="mailto:alaayasser2018@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%AC%D9%84%D8%B3%D8%A9%20%D8%AA%D8%B5%D9%88%D9%8A%D8%B1">
+            <span class="link-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="3"/><path d="M4.2 7.4L12 13l7.8-5.6"/></svg></span>
+            <span class="link-b">
+              <span class="link-t">إيميل <em>للعروض الرسمية</em></span>
+              <span class="link-d">للعروض والفواتير ومشاريع البراندات</span>
+            </span>
+            <span class="link-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H6"/><path d="M11 6l-6 6 6 6"/></svg></span>
+          </a>
+        </li>
+      </ul>
+      <p class="links-note"><i aria-hidden="true"></i>اللينك ده بيتحدّث من لوحة تحكم بسيطة — تغيّر رقم، تضيف رابط، أو تشيل واحد في ثانية.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="work">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-num">٠٢ — شغلي</span>
+          <h2 class="sec-h">مختار من الجلسات</h2>
+          <p class="sec-sub">كل صورة هنا ليها قصة: إضاءة اتحسبت، ولحظة اتصادت قبل ما تعدّي.</p>
+        </div>
+        <span class="sec-meta">دوس على أي صورة تكبّرها</span>
+      </div>
+      <div class="work">
+        <figure class="wk rv" style="--i:0">
+          <img src="assets/img/work1.webp" width="900" height="1200" alt="إيد عروسة بحنّة على كتف العريس" loading="lazy" decoding="async">
+          <span class="wk-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/><path d="M11 8.4v5.2M8.4 11h5.2"/></svg></span>
+          <figcaption class="wk-cap">
+            <span><span class="wk-k">أفراح</span><span class="wk-t">ليلة منصور</span></span>
+            <span class="wk-n">٠١</span>
+          </figcaption>
+        </figure>
+        <figure class="wk rv" style="--i:1">
+          <img src="assets/img/work2.webp" width="900" height="1200" alt="طبق كشري على ترابيزة خشب بإضاءة دافية" loading="lazy" decoding="async">
+          <span class="wk-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/><path d="M11 8.4v5.2M8.4 11h5.2"/></svg></span>
+          <figcaption class="wk-cap">
+            <span><span class="wk-k">أكل ومنتجات</span><span class="wk-t">الطبلية</span></span>
+            <span class="wk-n">٠٢</span>
+          </figcaption>
+        </figure>
+        <figure class="wk rv" style="--i:2">
+          <img src="assets/img/work3.webp" width="900" height="1200" alt="كواليس ستوديو تصوير بإضاءة صفراء" loading="lazy" decoding="async">
+          <span class="wk-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/><path d="M11 8.4v5.2M8.4 11h5.2"/></svg></span>
+          <figcaption class="wk-cap">
+            <span><span class="wk-k">كواليس</span><span class="wk-t">ستوديو المنصورة</span></span>
+            <span class="wk-n">٠٣</span>
+          </figcaption>
+        </figure>
+        <figure class="wk rv" style="--i:3">
+          <img src="assets/img/work4.webp" width="900" height="1200" alt="بورتريه لسيدة بفستان كتان قدام حيطة طوب بلدي" loading="lazy" decoding="async">
+          <span class="wk-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/><path d="M11 8.4v5.2M8.4 11h5.2"/></svg></span>
+          <figcaption class="wk-cap">
+            <span><span class="wk-k">بورتريه</span><span class="wk-t">حكاية قطن</span></span>
+            <span class="wk-n">٠٤</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="about">
+    <div class="wrap about">
+      <div class="rv">
+        <span class="sec-num">٠٣ — عني</span>
+        <h2 class="sec-h" style="margin-bottom:22px">بصوّر التفاصيل اللي بتعدّي</h2>
+        <p class="about-p">بدأت بالكاميرا بتاعة والدي وأنا في أولى ثانوي، وكنت بصوّر فرح جيراني ببلاش عشان أتعلم. النهاردة بشتغل مع <b>براندات مطاعم ومتاجر ومصانع</b> في الدقهلية والقاهرة، وبخرج الجلسة من الفكرة للصورة النهائية لوحدي.</p>
+        <p class="about-p">الشغل عندي مش صورة حلوة وبس: بفكر في الفكرة، أجهّز الإضاءة، وأخرج الصورة اللي تبيع. بحب التفاصيل الصغيرة — إيد عروسة، بخار طبق سخن، وش شخص مرتاح قدام الكاميرا.</p>
+        <div class="tags">
+          <span class="tag">تصوير أفراح ومناسبات</span>
+          <span class="tag">بورتريه شخصي</span>
+          <span class="tag">تصوير أكل ومنتجات</span>
+          <span class="tag">محتوى سوشيال</span>
+          <span class="tag">إخراج ومونتاج</span>
+          <span class="tag">تصوير إعلانات</span>
+        </div>
+      </div>
+      <div class="facts rv" style="--i:1">
+        <div class="fact"><span>سنين الخبرة</span><b>٧ سنين</b></div>
+        <div class="fact"><span>جلسات خلصت</span><b>١٤٠+ جلسة</b></div>
+        <div class="fact"><span>براندات اشتغلت معاها</span><b>٣٢ براند</b></div>
+        <div class="fact"><span>مدة التسليم</span><b>٤٨ ساعة للصور المختارة</b></div>
+        <div class="fact"><span>بتغطي</span><b>الدقهلية والقاهرة</b></div>
+        <div class="fact"><span>الحجز</span><b><i>متاح</i> يناير وفبراير</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="card">
+    <div class="wrap cardsec">
+      <div class="nfc rv">
+        <div class="nfc-card" data-tilt>
+          <div class="nfc-top">
+            <div>
+              <div class="nfc-n">زياد منصور</div>
+              <div class="nfc-r">مصوّر ومخرج محتوى · المنصورة</div>
+            </div>
+            <div class="nfc-qr"><img src="assets/img/qr.png" width="400" height="400" alt="كود QR بيوصل لصفحة زياد منصور" loading="lazy" decoding="async"></div>
+          </div>
+          <div class="nfc-bot">
+            <div class="nfc-l">alaayasser741.github.io/darb-identity</div>
+            <div class="nfc-wave" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 9.5a9 9 0 0 1 0 5"/><path d="M9.5 7.5a13 13 0 0 1 0 9"/><path d="M13 5.5a17 17 0 0 1 0 13"/></svg>
+            </div>
+          </div>
+        </div>
+        <p class="nfc-cap">كارت NFC مطبوع — المسحة الواحدة بتفتح الصفحة</p>
+      </div>
+      <div class="rv" style="--i:1">
+        <span class="sec-num">٠٤ — الكارت</span>
+        <h2 class="sec-h" style="margin-bottom:16px">كارت بيشتغل بمسحة</h2>
+        <p class="sec-sub">بدل ما تقول «دور عليّ على انستجرام»، قرّب الموبايل من الكارت أو امسح الكود: الصفحة بتفتح في ثانية، وكل حاجة فيها.</p>
+        <div class="qr-steps">
+          <div class="qr-step"><b>١</b><p><strong>كارت NFC</strong> للاجتماعات والمعارض — المسحة بتفتح الصفحة من غير تطبيق.</p></div>
+          <div class="qr-step"><b>٢</b><p><strong>كود QR</strong> على الفلاير والفاتورة وعلبة الأوردر، جاهز للطباعة بأي مقاس.</p></div>
+          <div class="qr-step"><b>٣</b><p><strong>لينك قصير</strong> يتبعت في رسالة أو بيو، والشير على واتساب بيطلع باسمك وصورتك.</p></div>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn--ghost" href="https://wa.me/201040353590?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A7%D9%84%D9%83%D8%A7%D8%B1%D8%AA%20%D9%88%D8%A7%D9%84%D9%83%D9%88%D8%AF" target="_blank" rel="noopener">اسأل عن الكارت</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2>عندك <em>فكرة</em>؟ خلّينا نصوّرها</h2>
+      <p>ابعتلي على واتساب واقوللي المناسبة والتاريخ، وأنا أرد عليك بأسعار واضحة ومواعيد متاحة.</p>
+      <div class="contact-cta">
+        <a class="btn btn--amber" href="https://wa.me/201040353590?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%AC%D9%84%D8%B3%D8%A9%20%D8%AA%D8%B5%D9%88%D9%8A%D8%B1" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.2 8.2 0 1 1 8 19.2z"/><path d="M8.6 9.1c.2 2.4 2 4.3 4.4 4.7"/></svg>
+          احجز على واتساب
+        </a>
+        <a class="btn btn--ghost" href="mailto:alaayasser2018@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%AC%D9%84%D8%B3%D8%A9%20%D8%AA%D8%B5%D9%88%D9%8A%D8%B1">ابعت إيميل</a>
+      </div>
+      <div>
+        <button class="share" type="button" id="shareBtn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="17.5" cy="6" r="2.6"/><circle cx="6.5" cy="12" r="2.6"/><circle cx="17.5" cy="18" r="2.6"/><path d="M8.9 10.7l6.2-3.4M8.9 13.3l6.2 3.4"/></svg>
+          شارك الصفحة
+        </button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap ftr-in">
+    <span>زياد منصور — صفحة هوية رقمية · <a href="https://darb-software.vercel.app/" target="_blank" rel="noopener">نموذج تجريبي من درب</a></span>
+    <div class="ftr-soc">
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="انستجرام"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
+      <a href="https://www.behance.net/" target="_blank" rel="noopener" aria-label="بيهانس"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h5a2.5 2.5 0 0 1 0 5H4z"/><path d="M4 12h5.6a2.8 2.8 0 0 1 0 5.6H4z"/><path d="M15.5 14.6h5a2.5 2.5 0 0 0-5 0v1a2.5 2.5 0 0 0 4.6 1.2"/></svg></a>
+      <a href="https://wa.me/201040353590" target="_blank" rel="noopener" aria-label="واتساب"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5l1.3-4.2A8.2 8.2 0 1 1 8 19.2z"/></svg></a>
+      <a href="mailto:alaayasser2018@gmail.com" aria-label="إيميل"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="3"/><path d="M4.2 7.4L12 13l7.8-5.6"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<dialog class="lb" id="lb">
+  <button class="lb-x" type="button" id="lbClose" aria-label="اقفل">×</button>
+  <img id="lbImg" src="" alt="">
+  <div class="lb-cap"><span id="lbT"></span><span id="lbK"></span></div>
+</dialog>
+
+<div class="toast" id="toast" aria-live="polite"><span></span></div>
+
+<script>
+(function(){
+  "use strict";
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var force = /(?:^|[?&])reveal=1/.test(location.search);
+  var fine = window.matchMedia("(pointer: fine)").matches;
+  var AR = "٠١٢٣٤٥٦٧٨٩";
+  function ar(n){ return String(n).replace(/\d/g, function(d){ return AR[+d]; }); }
+
+  /* loader */
+  var loader = document.getElementById("loader");
+  var hidden = false;
+  function hideLoader(){
+    if (hidden || !loader) return;
+    hidden = true;
+    document.body.classList.add("ready");
+    loader.classList.add("is-hidden");
+    window.setTimeout(function(){ if (loader && loader.parentNode) loader.parentNode.removeChild(loader); }, 900);
+  }
+  var start = Date.now();
+  function ready(){
+    var wait = Math.max(0, 620 - (Date.now() - start));
+    window.setTimeout(hideLoader, wait);
+  }
+  if (document.readyState === "complete") ready();
+  else window.addEventListener("load", ready, { once: true });
+  window.setTimeout(hideLoader, 3600);
+
+  /* scroll progress */
+  var bar = document.getElementById("progress");
+  var ticking = false;
+  function onScroll(){
+    if (ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function(){
+      var h = document.documentElement;
+      var max = h.scrollHeight - h.clientHeight;
+      var p = max > 0 ? h.scrollTop / max : 0;
+      if (bar) bar.style.transform = "scaleX(" + p.toFixed(4) + ")";
+      ticking = false;
+    });
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  /* reveal */
+  var items = Array.prototype.slice.call(document.querySelectorAll(".rv"));
+  if (force){ items.forEach(function(el){ el.classList.add("in"); }); }
+  else if ("IntersectionObserver" in window && !reduce){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); }
+      });
+    }, { rootMargin: "0px 0px -12% 0px", threshold: 0.12 });
+    items.forEach(function(el){ io.observe(el); });
+  } else {
+    items.forEach(function(el){ el.classList.add("in"); });
+  }
+  window.setTimeout(function(){
+    items.forEach(function(el){
+      var r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight * 1.25) el.classList.add("in");
+    });
+  }, 1400);
+
+  /* counters */
+  var nums = Array.prototype.slice.call(document.querySelectorAll("[data-count]"));
+  function runCount(el){
+    var target = parseInt(el.getAttribute("data-count"), 10) || 0;
+    var suffix = el.getAttribute("data-suffix") || "";
+    if (reduce){ el.textContent = ar(target) + suffix; return; }
+    var t0 = 0, dur = 1250;
+    function step(ts){
+      if (!t0) t0 = ts;
+      var k = Math.min(1, (ts - t0) / dur);
+      var e = 1 - Math.pow(1 - k, 3);
+      el.textContent = ar(Math.round(target * e)) + (k === 1 ? suffix : "");
+      if (k < 1) window.requestAnimationFrame(step);
+    }
+    window.requestAnimationFrame(step);
+  }
+  if (force){ nums.forEach(function(el){ el.textContent = ar(parseInt(el.getAttribute("data-count"),10)||0) + (el.getAttribute("data-suffix")||""); }); }
+  else if ("IntersectionObserver" in window){
+    var io2 = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting){ runCount(en.target); io2.unobserve(en.target); }
+      });
+    }, { threshold: 0.5 });
+    nums.forEach(function(el){ io2.observe(el); });
+  } else { nums.forEach(runCount); }
+
+  /* pointer spotlight */
+  if (fine && !reduce){
+    var raf = false, px = 0, py = 0;
+    window.addEventListener("pointermove", function(e){
+      px = e.clientX; py = e.clientY;
+      document.body.classList.add("has-pointer");
+      if (raf) return;
+      raf = true;
+      window.requestAnimationFrame(function(){
+        document.body.style.setProperty("--mx", px + "px");
+        document.body.style.setProperty("--my", py + "px");
+        raf = false;
+      });
+    }, { passive: true });
+  }
+
+  /* tilt */
+  if (fine && !reduce){
+    Array.prototype.slice.call(document.querySelectorAll("[data-tilt]")).forEach(function(card){
+      var box = card.parentNode;
+      box.addEventListener("pointermove", function(e){
+        var r = box.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width - 0.5;
+        var y = (e.clientY - r.top) / r.height - 0.5;
+        card.style.setProperty("--ry", (x * 9).toFixed(2) + "deg");
+        card.style.setProperty("--rx", (-y * 9).toFixed(2) + "deg");
+        if (card.classList.contains("portrait")){
+          card.style.transform = "translate3d(" + (x * -10).toFixed(1) + "px," + (y * -10).toFixed(1) + "px,0)";
+        }
+      });
+      box.addEventListener("pointerleave", function(){
+        card.style.setProperty("--ry", "0deg");
+        card.style.setProperty("--rx", "0deg");
+        if (card.classList.contains("portrait")) card.style.transform = "";
+      });
+    });
+  }
+
+  /* magnetic links */
+  if (fine && !reduce){
+    Array.prototype.slice.call(document.querySelectorAll("[data-magnet]")).forEach(function(el){
+      el.addEventListener("pointermove", function(e){
+        var r = el.getBoundingClientRect();
+        var x = (e.clientX - r.left - r.width / 2) / r.width;
+        var y = (e.clientY - r.top - r.height / 2) / r.height;
+        el.style.transform = "translate3d(" + (x * 6).toFixed(2) + "px," + (y * 5).toFixed(2) + "px,0)";
+      });
+      el.addEventListener("pointerleave", function(){ el.style.transform = ""; });
+    });
+  }
+
+  /* lightbox */
+  var lb = document.getElementById("lb");
+  var lbImg = document.getElementById("lbImg");
+  var lbT = document.getElementById("lbT");
+  var lbK = document.getElementById("lbK");
+  if (lb && typeof lb.showModal === "function"){
+    Array.prototype.slice.call(document.querySelectorAll(".wk")).forEach(function(fig){
+      var img = fig.querySelector("img");
+      var t = fig.querySelector(".wk-t");
+      var k = fig.querySelector(".wk-k");
+      fig.addEventListener("click", function(){
+        lbImg.src = img.currentSrc || img.src;
+        lbImg.alt = img.alt;
+        lbT.textContent = t ? t.textContent : "";
+        lbK.textContent = k ? k.textContent : "";
+        lb.showModal();
+        document.body.classList.add("is-locked");
+      });
+      fig.setAttribute("tabindex", "0");
+      fig.setAttribute("role", "button");
+      fig.setAttribute("aria-label", "كبّر صورة " + (t ? t.textContent : ""));
+      fig.addEventListener("keydown", function(e){
+        if (e.key === "Enter" || e.key === " "){ e.preventDefault(); fig.click(); }
+      });
+    });
+    function closeLb(){ if (lb.open) lb.close(); }
+    document.getElementById("lbClose").addEventListener("click", closeLb);
+    lb.addEventListener("close", function(){ document.body.classList.remove("is-locked"); });
+    lb.addEventListener("click", function(e){ if (e.target === lb) closeLb(); });
+  }
+
+  /* share */
+  var shareBtn = document.getElementById("shareBtn");
+  var toast = document.getElementById("toast");
+  var toastT;
+  function say(msg){
+    if (!toast) return;
+    toast.querySelector("span").textContent = msg;
+    toast.classList.add("is-on");
+    window.clearTimeout(toastT);
+    toastT = window.setTimeout(function(){ toast.classList.remove("is-on"); }, 2200);
+  }
+  if (shareBtn){
+    shareBtn.addEventListener("click", function(){
+      var data = { title: "زياد منصور | صفحة هوية رقمية", text: "شغلي وكل لينكاتي في صفحة واحدة", url: location.href };
+      if (navigator.share){
+        navigator.share(data).catch(function(){});
+        return;
+      }
+      var url = location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ say("اللينك اتنسخ ✓"); }, function(){ say(url); });
+      } else { say(url); }
+    });
+  }
+})();
+</script>
+</body>
+</html>
